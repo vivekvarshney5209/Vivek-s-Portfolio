@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vivek Kumar Varshney|</title>
+  <meta name="description" content="Portfolio of Vivek Kumar Varshney, a B.Tech CSE (AI &amp; ML) student, Python programmer and aspiring frontend developer.">
+  <meta name="theme-color" content="#0B0C0B">
+
+  <!-- Fonts: Archivo (display, variable width) + Newsreader (editorial text). Both have system fallbacks in style.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap" rel="stylesheet">
+
+  <!-- Inline SVG favicon, so there is no missing file -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0C0B'/%3E%3Cpath d='M12 16l20 34 20-34' fill='none' stroke='%23B9DF91' stroke-width='7'/%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Cinematic loader ===== -->
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader__inner">
+      <p class="loader__title"><span>VIVEK</span><span>BEYOND THE CODE</span></p>
+      <div class="loader__bar"><i id="loaderBar"></i></div>
+      <p class="loader__count"><span id="loaderCount">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- ===== Global atmosphere layers ===== -->
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#home" aria-label="Vivek, back to top">VIVEK<span>.</span></a>
+
+    <nav class="nav__menu" id="navMenu" aria-label="Primary">
+      <ul class="nav__list" id="navList">
+        <li><a href="#home" data-nav>Home</a></li>
+        <li><a href="#about" data-nav>About</a></li>
+        <li><a href="#skills" data-nav>Skills</a></li>
+        <li><a href="#journey" data-nav>Journey</a></li>
+        <li><a href="#certification" data-nav>Certification</a></li>
+        <li><a href="#profiles" data-nav>Profiles</a></li>
+        <li><a href="#projects" data-nav>Projects</a></li>
+        <li><a href="#contact" data-nav>Contact</a></li>
+      </ul>
+      <span class="nav__indicator" id="navIndicator" aria-hidden="true"></span>
+    </nav>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== 1. HERO ===== -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero__bg" aria-hidden="true">
+        <!-- Optional looping video. Drop a file at assets/videos/hero.mp4 and uncomment. -->
+        <!--
+        <video class="hero__video" autoplay muted loop playsinline preload="none" poster="">
+          <source src="assets/videos/hero.mp4" type="video/mp4">
+        </video>
+        -->
+        <div class="light light--red" data-parallax="0.08"></div>
+        <div class="light light--green" data-parallax="0.14"></div>
+        <div class="orbits" data-parallax="0.05">
+          <div class="orbit orbit--1"><i></i></div>
+          <div class="orbit orbit--2"><i></i></div>
+          <div class="orbit orbit--3"><i></i></div>
+          <div class="orbit__core"></div>
+        </div>
+        <div class="gridlines"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="status" aria-label="Status: open to internships and learning">
+          <span class="status__dot"></span> Open to internships &amp; learning in public
+        </p>
+
+        <h1 class="hero__title" id="heroTitle">
+          <span class="mask"><span class="mask__line" data-split>THE</span></span>
+          <span class="mask"><span class="mask__line mask__line--outline" data-split>HONORED</span></span>
+          <span class="mask"><span class="mask__line mask__line--red" data-split>ONE</span></span>
+        </h1>
+
+        <div class="hero__meta">
+          <p class="hero__name">Vivek Kumar Varshney</p>
+          <p class="hero__role">B.Tech student in Computer Science Engineering (Artificial Intelligence &amp; Machine Learning). Python programmer and aspiring frontend developer.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects" data-magnetic>Explore my work</a>
+            <a class="btn btn--ghost" href="#about" data-magnetic>About me</a>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About section">
+        <span class="scroll-cue__line"></span>
+        <span class="scroll-cue__text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Python</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git &amp; GitHub</span><span>Azure Fundamentals</span><span>AI &amp; Machine Learning</span>
+        <span>Python</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git &amp; GitHub</span><span>Azure Fundamentals</span><span>AI &amp; Machine Learning</span>
+      </div>
+    </div>
+
+    <!-- ===== 2. ABOUT ===== -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap about__grid">
+        <h2 class="display about__title" id="aboutTitle">
+          <span class="mask"><span class="mask__line" data-reveal>I build</span></span>
+          <span class="mask"><span class="mask__line" data-reveal>what I</span></span>
+          <span class="mask"><span class="mask__line mask__line--red" data-reveal>learn.</span></span>
+        </h2>
+
+        <div class="about__body">
+          <p class="lead" data-reveal>I'm Vivek, a Computer Science Engineering student specialising in Artificial Intelligence and Machine Learning. I write Python, shape interfaces with HTML, CSS and JavaScript, and use Git and GitHub to keep every experiment on record.</p>
+
+          <div class="about__cols">
+            <article data-reveal>
+              <h3>Education</h3>
+              <p>B.Tech, Computer Science Engineering with a specialisation in AI &amp; ML.</p>
+            </article>
+            <article data-reveal>
+              <h3>Interests</h3>
+              <p>Frontend web development, motion and interaction design, and how machine learning can make software more useful.</p>
+            </article>
+            <article data-reveal>
+              <h3>Learning now</h3>
+              <p>AI and machine learning fundamentals, deeper JavaScript, and cloud basics on Microsoft Azure.</p>
+            </article>
+            <article data-reveal>
+              <h3>Goal</h3>
+              <p>Grow into a software developer who ships clean, accessible interfaces, and land an internship where I can contribute and learn from a team.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. SKILLS ===== -->
+    <section class="section skills" id="skills" aria-labelledby="skillsTitle">
+      <div class="wrap">
+        <h2 class="display" id="skillsTitle" data-reveal>Tools I work with</h2>
+        <p class="section__intro" data-reveal>No percentages. Just the things I use, and the things I'm still learning.</p>
+
+        <ul class="skill-grid">
+          <li class="skill" data-reveal tabindex="0"><span class="skill__name">Python</span><span class="skill__note">Problem solving and the base for my ML studies</span></li>
+          <li class="skill" data-reveal tabindex="0"><span class="skill__name">HTML</span><span class="skill__note">Semantic, accessible page structure</span></li>
+          <li class="skill" data-reveal tabindex="0"><span class="skill__name">CSS</span><span class="skill__note">Layout, responsive design and animation</span></li>
+          <li class="skill" data-reveal tabindex="0"><span class="skill__name">JavaScript</span><span class="skill__note">Interactivity and the DOM</span></li>
+          <li class="skill" data-reveal tabindex="0"><span class="skill__name">Git</span><span class="skill__note">Version control for every project</span></li>
+          <li class="skill" data-reveal tabindex="0"><span class="skill__name">GitHub</span><span class="skill__note">Hosting, collaboration and publishing</span></li>
+          <li class="skill skill--wide" data-reveal tabindex="0"><span class="skill__name">Frontend Development</span><span class="skill__note">Turning designs into fast, responsive interfaces</span></li>
+          <li class="skill" data-reveal tabindex="0"><span class="skill__name">Microsoft Azure</span><span class="skill__note">Cloud fundamentals (AZ-900)</span></li>
+          <li class="skill skill--learning" data-reveal tabindex="0"><span class="skill__name">AI &amp; ML</span><span class="skill__note">Currently learning</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 4. EDUCATION & JOURNEY ===== -->
+    <section class="section journey" id="journey" aria-labelledby="journeyTitle">
+      <div class="wrap">
+        <h2 class="display" id="journeyTitle" data-reveal>The journey so far</h2>
+
+        <ol class="timeline" id="timeline">
+          <span class="timeline__line" aria-hidden="true"><i id="timelineFill"></i></span>
+
+          <li class="step" data-reveal>
+            <h3>B.Tech, CSE (AI &amp; ML)</h3>
+            <p>Began my degree in Computer Science Engineering with a focus on Artificial Intelligence and Machine Learning.</p>
+          </li>
+          <li class="step" data-reveal>
+            <h3>Programming foundations</h3>
+            <p>Built problem-solving habits with Python and practised on coding platforms.</p>
+          </li>
+          <li class="step" data-reveal>
+            <h3>Frontend web development</h3>
+            <p>Learned HTML5, CSS3 and JavaScript, and started using Git and GitHub for my work.</p>
+          </li>
+          <li class="step" data-reveal>
+            <h3>Cloud fundamentals</h3>
+            <p>Studied Microsoft Azure Fundamentals (AZ-900).</p>
+          </li>
+          <li class="step step--now" data-reveal>
+            <h3>Now: AI, ML and building</h3>
+            <p>Going deeper into machine learning and preparing my first public projects.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 5. CERTIFICATION ===== -->
+    <section class="section cert" id="certification" aria-labelledby="certTitle">
+      <div class="wrap">
+        <h2 class="display" id="certTitle" data-reveal>Certification</h2>
+
+        <article class="certificate" data-reveal data-tilt>
+          <div class="certificate__seal" aria-hidden="true"><span>AZ</span><span>900</span></div>
+          <div class="certificate__main">
+            <p class="certificate__issuer">Microsoft</p>
+            <h3 class="certificate__name">Azure Fundamentals</h3>
+            <p class="certificate__code">Exam AZ-900</p>
+            <p class="certificate__holder">Awarded to <strong>Vivek Kumar Varshney</strong></p>
+          </div>
+
+          <!-- EDIT: replace the placeholder values below with your real credential details -->
+          <dl class="certificate__details">
+            <div><dt>Credential ID</dt><dd id="certId">Add your credential ID</dd></div>
+            <div><dt>Issued</dt><dd id="certDate">Add issue date</dd></div>
+            <div><dt>Status</dt><dd id="certStatus">Add status (earned / in progress)</dd></div>
+          </dl>
+
+          <!-- EDIT: set href to your Microsoft Learn / Credly verification link -->
+          <a class="btn btn--primary certificate__verify" id="certVerify" href="#certification" data-placeholder="Add your Microsoft verification link in index.html (id=certVerify)." target="_blank" rel="noopener noreferrer">Verify credential</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 6. CODING PROFILES ===== -->
+    <section class="section profiles" id="profiles" aria-labelledby="profilesTitle">
+      <div class="wrap">
+        <h2 class="display" id="profilesTitle" data-reveal>Find me where I practise</h2>
+
+        <ul class="profile-grid">
+          <li>
+            <a class="profile" href="https://github.com/vivekvarshney5209" target="_blank" rel="noopener noreferrer" data-reveal data-tilt>
+              <svg class="profile__icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.38 7.86 10.9.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
+              <span class="profile__name">GitHub</span>
+              <span class="profile__desc">Repositories, experiments and version history.</span>
+              <span class="profile__go">github.com/vivekvarshney5209</span>
+            </a>
+          </li>
+          <li>
+            <a class="profile" href="https://leetcode.com/u/leetvivek17/"  target="_blank" rel="noopener noreferrer" data-reveal data-tilt>
+              <svg class="profile__icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M16 4 5.5 14.5a3.5 3.5 0 0 0 0 5 3.5 3.5 0 0 0 5 0L14 16M10 11l4-4M13 20h8"/></svg>
+              <span class="profile__name">LeetCode</span>
+              <span class="profile__desc">Practising problem solving and algorithms.</span>
+              <span class="profile__go">leetcode.com/u/leetvivek17</span>
+            </a>
+          </li>
+          <li>
+            <a class="profile" href="https://app.bytexl.ai/@vivekkumarvarshney" target="_blank" rel="noopener noreferrer" data-reveal data-tilt>
+              <svg class="profile__icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg>
+              <span class="profile__name">ByteXL</span>
+              <span class="profile__desc">Hands-on coding practice and learning.</span>
+              <span class="profile__go">https://app.bytexl.ai/@vivekkumarvarshney</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 7. PROJECTS ===== -->
+    <section class="section projects" id="projects" aria-labelledby="projectsTitle">
+      <div class="wrap">
+        <h2 class="display" id="projectsTitle" data-reveal>Projects in progress</h2>
+        <p class="section__intro" data-reveal>Real projects land here as I finish them. Nothing is padded.</p>
+
+        <!--
+          HOW TO ADD A PROJECT
+          1. Copy one <article class="project-card"> block below (or the template in script.js).
+          2. Remove the class "project-card--placeholder" and fill in title, description, tags and links.
+          3. Delete a placeholder card when you no longer need it.
+        -->
+        <div class="project-grid" id="projectGrid">
+
+          <article class="project-card project-card--placeholder" data-reveal data-tilt>
+            <div class="project-card__media" aria-hidden="true"><span class="project-card__shape"></span></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Project one</h3>
+              <p class="project-card__desc">Currently being planned and built. Details will appear here once it is ready to share.</p>
+              <ul class="project-card__tags"><li>In progress</li></ul>
+              <div class="project-card__links">
+                <span class="project-card__soon">Coming soon</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card--placeholder" data-reveal data-tilt>
+            <div class="project-card__media" aria-hidden="true"><span class="project-card__shape"></span></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Project two</h3>
+              <p class="project-card__desc">Another idea on the workbench. It will be added here with a live demo and source code.</p>
+              <ul class="project-card__tags"><li>In progress</li></ul>
+              <div class="project-card__links">
+                <span class="project-card__soon">Coming soon</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card--placeholder" data-reveal data-tilt>
+            <div class="project-card__media" aria-hidden="true"><span class="project-card__shape"></span></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Project three</h3>
+              <p class="project-card__desc">Reserved for an AI and machine learning build as my studies progress.</p>
+              <ul class="project-card__tags"><li>In progress</li></ul>
+              <div class="project-card__links">
+                <span class="project-card__soon">Coming soon</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8. CONTACT ===== -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="contact__bg" aria-hidden="true">
+        <div class="light light--red" data-parallax="0.06"></div>
+        <div class="light light--green" data-parallax="0.1"></div>
+      </div>
+
+      <div class="wrap contact__inner">
+        <h2 class="contact__title" id="contactTitle">
+          <span class="mask"><span class="mask__line" data-reveal>LET'S BUILD</span></span>
+          <span class="mask"><span class="mask__line mask__line--outline" data-reveal>SOMETHING</span></span>
+          <span class="mask"><span class="mask__line mask__line--red" data-reveal>MEANINGFUL.</span></span>
+        </h2>
+
+        <ul class="contact__links">
+          <li><a class="contact__link" href="tel:+917983944928" data-magnetic><span>Phone</span><strong>+91 7983944928</strong></a></li>
+          <li><a class="contact__link" href="varshneyvivek520917@gmail.com" data-magnetic><span>Email</span><strong>varshneyvivek520917@gmail.com</strong></a></li>
+          <li><a class="contact__link" href="https://github.com/vivekvarshney5209" target="_blank" rel="noopener noreferrer" data-magnetic><span>GitHub</span><strong>vivekvarshney5209</strong></a></li>
+          <li><a class="contact__link" href="https://www.linkedin.com/in/vivekvarshney5209" target="_blank" rel="noopener noreferrer" data-magnetic><span>LinkedIn</span><strong>vivekvarshney5209</strong></a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Vivek Kumar Varshney. Designed and coded by hand.</p>
+    <br>
+    <a href="#home" class="footer__top">Back to top</a>
+  </footer>
+
+  <!-- Small message bar used when a placeholder link is clicked -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
